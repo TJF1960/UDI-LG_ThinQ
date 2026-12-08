@@ -1,0 +1,38 @@
+{
+  "name": "LG ThinQ",
+  "version": "0.5.21",
+  "docs": "README.md",
+  "type": "python3",
+  "executable": "lgthinq_dynamic.py",
+  "install": "install.sh",
+  "description": "LG ThinQ 0.5.21 - refrigerator communication ST, door GV4, temperature and Ice Plus controls",
+  "notice": "PG3 uses PG3 Short Poll as the automatic fallback polling interval when LG real-time events are unavailable, and PG3 Long Poll for periodic full reconciliation. Recommended defaults are 120 and 600 seconds.",
+  "shortPoll": "120",
+  "longPoll": "600",
+  "profile_version": "0.5.21",
+  "customParams": {
+    "plugin_name": "LG ThinQ",
+    "thinq_pat": "",
+    "country_code": "US",
+    "client_id": "AUTO"
+  },
+  "credits": [
+    {
+      "title": "LG ThinQ",
+      "author": "TJF1960",
+      "version": "0.5.21",
+      "date": "2026-10-14",
+      "source": "local"
+    }
+  ],
+  "logLevel": "INFO",
+  "store": {
+    "developer": "local",
+    "purchaseOptions": [
+      {
+        "isPerpetual": true,
+        "price": 0
+      }
+    ]
+  }
+}

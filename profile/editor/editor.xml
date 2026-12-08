@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<editors>
+  <editor id="LGTD_CONN">
+    <range uom="25" subset="0,1,2,3,4" nls="LGTD_CONN"/>
+  </editor>
+  <editor id="LGTD_MODE">
+    <range uom="25" subset="0,1,2" nls="LGTD_MODE"/>
+  </editor>
+  <editor id="LGTD_BOOL">
+    <range uom="25" subset="0,1" nls="LGTD_BOOL"/>
+  </editor>
+  <editor id="LGTD_PAT">
+    <range uom="25" subset="0,1,2,3" nls="LGTD_PAT"/>
+  </editor>
+  <editor id="LGTD_APPSTATE">
+    <range uom="25" subset="0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36" nls="LGTD_APPSTATE"/>
+  </editor>
+  <editor id="LGTD_MICRO_LIGHT">
+    <range uom="25" subset="0,1,2" nls="LGTD_MICRO_LIGHT"/>
+  </editor>
+  <editor id="LGTD_MICRO_FAN">
+    <range uom="25" subset="0,1,2,3,4" nls="LGTD_MICRO_FAN"/>
+  </editor>
+  <editor id="LGTD_OVEN_COOK">
+    <range uom="25" subset="0,1" nls="LGTD_OVEN_COOK"/>
+  </editor>
+<editor id="INTEGER">
+    <range uom="25" min="0" max="1000000" prec="0"/>
+  </editor>
+  <editor id="TIME">
+    <range uom="151" min="0" max="2147483647" prec="0"/>
+  </editor>
+  <editor id="LGTD_CAP_SLOT">
+    <range uom="25" min="1" max="14" prec="0"/>
+  </editor>
+  <editor id="LGTD_CAP_VALUE">
+    <range uom="25" min="-100000" max="1000000" prec="2"/>
+  </editor>
+</editors>

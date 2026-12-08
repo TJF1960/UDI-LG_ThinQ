@@ -1,0 +1,4 @@
+udi_interface>=3.3.13
+requests>=2.31.0
+aiohttp>=3.13.5
+pyOpenSSL

@@ -1,0 +1,434 @@
+ND-lgtdctl-NAME = LG ThinQ
+ND-lgtdctl-ICON = GenericRspCtl
+ST-lgtdctl-ST-NAME = Connection Status
+ST-lgtdctl-GV1-NAME = ThinQ Mode
+ST-lgtdctl-GV2-NAME = Export Available
+ST-lgtdctl-GV3-NAME = Last Discovery
+ST-lgtdctl-GV4-NAME = Device Count
+ST-lgtdctl-GV5-NAME = Export Count
+ST-lgtdctl-GV6-NAME = Last Export
+ST-lgtdctl-GV7-NAME = PAT Status
+
+ST-NAME = Connection Status
+GV1-NAME = ThinQ Mode
+GV2-NAME = Export Available
+GV3-NAME = Last Discovery
+GV4-NAME = Device Count
+GV5-NAME = Export Count
+GV7-NAME = PAT Status
+
+CMD-QUERY-NAME = Query
+CMD-DISCOVER-NAME = Discover Devices
+CMD-EXPORT-NAME = Export Profiles
+CMD-DUMPCAPS-NAME = Dump Capabilities
+
+LGTD_CONN-0 = Offline
+LGTD_CONN-1 = Connected
+LGTD_CONN-2 = Disconnected
+LGTD_CONN-3 = Error
+LGTD_CONN-4 = Not Configured
+
+LGTD_MODE-0 = Unavailable
+LGTD_MODE-1 = SDK
+LGTD_MODE-2 = Legacy Polling
+
+LGTD_BOOL-0 = False
+LGTD_BOOL-1 = True
+
+LGTD_PAT-0 = Missing
+LGTD_PAT-1 = Present
+LGTD_PAT-2 = Invalid
+LGTD_PAT-3 = Error
+
+ND-lgtdappl-NAME = LG ThinQ Appliance
+ND-lgtdappl-ICON = GenericCtl
+ST-lgtdappl-ST-NAME = Run State
+ST-lgtdappl-GV1-NAME = Remote Control
+ST-lgtdappl-GV2-NAME = Remaining Time
+ST-lgtdappl-GV3-NAME = Total Time
+ST-lgtdappl-GV4-NAME = Microwave Light
+ST-lgtdappl-GV5-NAME = Microwave Fan
+ST-lgtdappl-GV20-NAME = Last Poll
+ST-lgtdappl-GV22-NAME = Event Connected
+ST-lgtdappl-GV21-NAME = Last Event
+
+LGTD_APPSTATE-0 = Unknown
+LGTD_APPSTATE-1 = Idle
+LGTD_APPSTATE-2 = Off
+LGTD_APPSTATE-3 = On
+LGTD_APPSTATE-4 = Running
+LGTD_APPSTATE-5 = Paused
+LGTD_APPSTATE-6 = Complete
+LGTD_APPSTATE-7 = Error
+LGTD_APPSTATE-8 = Cooking
+LGTD_APPSTATE-9 = Cooking
+LGTD_APPSTATE-10 = Complete
+LGTD_APPSTATE-11 = Preheating
+LGTD_APPSTATE-12 = Preheating
+LGTD_APPSTATE-13 = Preheat Complete
+LGTD_APPSTATE-14 = Oven Setting
+LGTD_APPSTATE-15 = Done
+LGTD_APPSTATE-16 = Cooling
+LGTD_APPSTATE-17 = Cleaning
+LGTD_APPSTATE-18 = Cleaning Done
+LGTD_APPSTATE-19 = Spinning
+LGTD_APPSTATE-20 = Rinsing
+LGTD_APPSTATE-21 = Drying
+LGTD_APPSTATE-22 = Dispensing
+LGTD_APPSTATE-23 = Prewash
+LGTD_APPSTATE-24 = Detecting
+LGTD_APPSTATE-25 = Wrinkle Care
+LGTD_APPSTATE-26 = Scheduled
+LGTD_APPSTATE-27 = Delay Start
+LGTD_APPSTATE-28 = Soaking
+LGTD_APPSTATE-29 = Rinse Hold
+LGTD_APPSTATE-30 = Refreshing
+LGTD_APPSTATE-31 = Add Drain
+LGTD_APPSTATE-32 = Detergent Amount
+LGTD_APPSTATE-33 = Steam Softening
+LGTD_APPSTATE-34 = Freeze Protection Idle
+LGTD_APPSTATE-35 = Freeze Protection Running
+LGTD_APPSTATE-36 = Freeze Protection Paused
+
+
+LGTD_MICRO_LIGHT-0 = Off
+LGTD_MICRO_LIGHT-1 = Low
+LGTD_MICRO_LIGHT-2 = High
+
+LGTD_MICRO_FAN-0 = Off
+LGTD_MICRO_FAN-1 = Low
+LGTD_MICRO_FAN-2 = Medium
+LGTD_MICRO_FAN-3 = High
+LGTD_MICRO_FAN-4 = Turbo
+
+ND-lgtdoven-NAME = LG ThinQ Oven
+ND-lgtdoven-ICON = GenericCtl
+ST-lgtdoven-ST-NAME = Run State
+ST-lgtdoven-GV1-NAME = Remote Control
+ST-lgtdoven-GV2-NAME = Remaining Time
+ST-lgtdoven-GV3-NAME = Total Time
+ST-lgtdoven-GV6-NAME = Upper Oven Run State
+ST-lgtdoven-GV7-NAME = Lower Oven Run State
+ST-lgtdoven-GV8-NAME = Upper Set Temp
+ST-lgtdoven-GV9-NAME = Lower Set Temp
+ST-lgtdoven-GV10-NAME = Upper Remote Control
+ST-lgtdoven-GV11-NAME = Lower Remote Control
+ST-lgtdoven-GV12-NAME = Upper Remaining Time
+ST-lgtdoven-GV13-NAME = Lower Remaining Time
+ST-lgtdoven-GV14-NAME = Upper Cook Mode
+ST-lgtdoven-GV15-NAME = Lower Cook Mode
+ST-lgtdoven-GV20-NAME = Last Poll
+ST-lgtdoven-GV22-NAME = Event Connected
+ST-lgtdoven-GV21-NAME = Last Event
+CMD-LIGHTOFF-NAME = Light Off
+CMD-LIGHTLOW-NAME = Light Low
+CMD-LIGHTHIGH-NAME = Light High
+
+CMD-FANOFF-NAME = Fan Off
+CMD-FANLOW-NAME = Fan Low
+CMD-FANMED-NAME = Fan Medium
+CMD-FANHIGH-NAME = Fan High
+CMD-FANTURBO-NAME = Fan Turbo
+
+
+ND-lgtdwasher-NAME = LG ThinQ Washer
+ND-lgtdwasher-ICON = GenericCtl
+ST-lgtdwasher-ST-NAME = Cycle State
+ST-lgtdwasher-GV1-NAME = Remote Control
+ST-lgtdwasher-GV2-NAME = Remaining Time
+ST-lgtdwasher-GV3-NAME = Total / Estimated Time
+ST-lgtdwasher-GV20-NAME = Last Poll
+ST-lgtdwasher-GV21-NAME = Last Event
+ST-lgtdwasher-GV22-NAME = Event Connected
+
+ND-lgtddryer-NAME = LG ThinQ Dryer
+ND-lgtddryer-ICON = GenericCtl
+ST-lgtddryer-ST-NAME = Cycle State
+ST-lgtddryer-GV1-NAME = Remote Control
+ST-lgtddryer-GV2-NAME = Remaining Time
+ST-lgtddryer-GV3-NAME = Total / Estimated Time
+ST-lgtddryer-GV20-NAME = Last Poll
+ST-lgtddryer-GV21-NAME = Last Event
+ST-lgtddryer-GV22-NAME = Event Connected
+
+# LGQ 0.1.7 laundry controls
+CMD-START-NAME = Start
+CMD-STOP-NAME = Stop
+CMD-POWEROFF-NAME = Power Off
+
+# LGQ 0.2.0 generic capability slots
+ST-lgtdappl-GV6-NAME = Capability 1
+ST-lgtdappl-GV7-NAME = Capability 2
+ST-lgtdappl-GV8-NAME = Capability 3
+ST-lgtdappl-GV9-NAME = Capability 4
+ST-lgtdappl-GV10-NAME = Capability 5
+ST-lgtdappl-GV11-NAME = Capability 6
+ST-lgtdappl-GV12-NAME = Capability 7
+ST-lgtdappl-GV13-NAME = Capability 8
+ST-lgtdappl-GV14-NAME = Capability 9
+ST-lgtdappl-GV15-NAME = Capability 10
+ST-lgtdappl-GV16-NAME = Capability 11
+ST-lgtdappl-GV17-NAME = Capability 12
+ST-lgtdappl-GV18-NAME = Capability 13
+ST-lgtdappl-GV19-NAME = Capability 14
+
+
+# 0.3.0 reusable capability child nodes
+ND-lgtdcap-NAME = LG ThinQ Capability
+ND-lgtdcap-ICON = GenericCtl
+ST-lgtdcap-ST-NAME = Value
+ND-lgtdcapenum-NAME = LG ThinQ Writable Capability
+ND-lgtdcapenum-ICON = GenericCtl
+ST-lgtdcapenum-ST-NAME = Value
+CMD-SET0-NAME = Set Value 1
+CMD-SET1-NAME = Set Value 2
+CMD-SET2-NAME = Set Value 3
+CMD-SET3-NAME = Set Value 4
+CMD-SET4-NAME = Set Value 5
+CMD-SET5-NAME = Set Value 6
+CMD-SET6-NAME = Set Value 7
+CMD-SET7-NAME = Set Value 8
+CMD-SET8-NAME = Set Value 9
+CMD-SET9-NAME = Set Value 10
+ST-lgtdwasher-GV4-NAME = Cycle Count
+
+LGTD_OVEN_COOK-0 = Unknown
+LGTD_OVEN_COOK-1 = Others / Idle
+
+ND-lgtdovensingle-NAME = LG ThinQ Oven
+ND-lgtdovensingle-ICON = GenericCtl
+ST-lgtdovensingle-ST-NAME = Run State
+ST-lgtdovensingle-GV1-NAME = Remote Control
+ST-lgtdovensingle-GV2-NAME = Remaining Time
+ST-lgtdovensingle-GV3-NAME = Total Time
+ST-lgtdovensingle-GV6-NAME = Oven Run State
+ST-lgtdovensingle-GV8-NAME = Set Temp
+ST-lgtdovensingle-GV10-NAME = Oven Remote Control
+ST-lgtdovensingle-GV12-NAME = Oven Remaining Time
+ST-lgtdovensingle-GV14-NAME = Cook Mode
+ST-lgtdovensingle-GV20-NAME = Last Poll
+ST-lgtdovensingle-GV21-NAME = Last Event
+ST-lgtdovensingle-GV22-NAME = Event Connected
+
+CMD-SETCAP-NAME = Set Capability
+CMDP-SETCAP-SLOT-NAME = Capability Slot
+CMDP-SETCAP-VALUE-NAME = Value / Enum Index
+
+# 0.5.0 Phase 5 generic presentation pool 1
+ND-lgtdg01-NAME = LG ThinQ Appliance
+ND-lgtdg01-ICON = GenericCtl
+ST-lgtdg01-ST-NAME = Run State
+ST-lgtdg01-GV1-NAME = Remote Control
+ST-lgtdg01-GV2-NAME = Remaining Time
+ST-lgtdg01-GV3-NAME = Total Time
+ST-lgtdg01-GV6-NAME = Capability 1
+ST-lgtdg01-GV7-NAME = Capability 2
+ST-lgtdg01-GV8-NAME = Capability 3
+ST-lgtdg01-GV9-NAME = Capability 4
+ST-lgtdg01-GV10-NAME = Capability 5
+ST-lgtdg01-GV11-NAME = Capability 6
+ST-lgtdg01-GV12-NAME = Capability 7
+ST-lgtdg01-GV13-NAME = Capability 8
+ST-lgtdg01-GV14-NAME = Capability 9
+ST-lgtdg01-GV15-NAME = Capability 10
+ST-lgtdg01-GV16-NAME = Capability 11
+ST-lgtdg01-GV17-NAME = Capability 12
+ST-lgtdg01-GV18-NAME = Capability 13
+ST-lgtdg01-GV19-NAME = Capability 14
+ST-lgtdg01-GV20-NAME = Last Poll
+ST-lgtdg01-GV21-NAME = Last Event
+ST-lgtdg01-GV22-NAME = Event Connected
+
+# 0.5.0 Phase 5 generic presentation pool 2
+ND-lgtdg02-NAME = LG ThinQ Appliance
+ND-lgtdg02-ICON = GenericCtl
+ST-lgtdg02-ST-NAME = Run State
+ST-lgtdg02-GV1-NAME = Remote Control
+ST-lgtdg02-GV2-NAME = Remaining Time
+ST-lgtdg02-GV3-NAME = Total Time
+ST-lgtdg02-GV6-NAME = Capability 1
+ST-lgtdg02-GV7-NAME = Capability 2
+ST-lgtdg02-GV8-NAME = Capability 3
+ST-lgtdg02-GV9-NAME = Capability 4
+ST-lgtdg02-GV10-NAME = Capability 5
+ST-lgtdg02-GV11-NAME = Capability 6
+ST-lgtdg02-GV12-NAME = Capability 7
+ST-lgtdg02-GV13-NAME = Capability 8
+ST-lgtdg02-GV14-NAME = Capability 9
+ST-lgtdg02-GV15-NAME = Capability 10
+ST-lgtdg02-GV16-NAME = Capability 11
+ST-lgtdg02-GV17-NAME = Capability 12
+ST-lgtdg02-GV18-NAME = Capability 13
+ST-lgtdg02-GV19-NAME = Capability 14
+ST-lgtdg02-GV20-NAME = Last Poll
+ST-lgtdg02-GV21-NAME = Last Event
+ST-lgtdg02-GV22-NAME = Event Connected
+
+# 0.5.0 Phase 5 generic presentation pool 3
+ND-lgtdg03-NAME = LG ThinQ Appliance
+ND-lgtdg03-ICON = GenericCtl
+ST-lgtdg03-ST-NAME = Run State
+ST-lgtdg03-GV1-NAME = Remote Control
+ST-lgtdg03-GV2-NAME = Remaining Time
+ST-lgtdg03-GV3-NAME = Total Time
+ST-lgtdg03-GV6-NAME = Capability 1
+ST-lgtdg03-GV7-NAME = Capability 2
+ST-lgtdg03-GV8-NAME = Capability 3
+ST-lgtdg03-GV9-NAME = Capability 4
+ST-lgtdg03-GV10-NAME = Capability 5
+ST-lgtdg03-GV11-NAME = Capability 6
+ST-lgtdg03-GV12-NAME = Capability 7
+ST-lgtdg03-GV13-NAME = Capability 8
+ST-lgtdg03-GV14-NAME = Capability 9
+ST-lgtdg03-GV15-NAME = Capability 10
+ST-lgtdg03-GV16-NAME = Capability 11
+ST-lgtdg03-GV17-NAME = Capability 12
+ST-lgtdg03-GV18-NAME = Capability 13
+ST-lgtdg03-GV19-NAME = Capability 14
+ST-lgtdg03-GV20-NAME = Last Poll
+ST-lgtdg03-GV21-NAME = Last Event
+ST-lgtdg03-GV22-NAME = Event Connected
+
+# 0.5.0 Phase 5 generic presentation pool 4
+ND-lgtdg04-NAME = LG ThinQ Appliance
+ND-lgtdg04-ICON = GenericCtl
+ST-lgtdg04-ST-NAME = Run State
+ST-lgtdg04-GV1-NAME = Remote Control
+ST-lgtdg04-GV2-NAME = Remaining Time
+ST-lgtdg04-GV3-NAME = Total Time
+ST-lgtdg04-GV6-NAME = Capability 1
+ST-lgtdg04-GV7-NAME = Capability 2
+ST-lgtdg04-GV8-NAME = Capability 3
+ST-lgtdg04-GV9-NAME = Capability 4
+ST-lgtdg04-GV10-NAME = Capability 5
+ST-lgtdg04-GV11-NAME = Capability 6
+ST-lgtdg04-GV12-NAME = Capability 7
+ST-lgtdg04-GV13-NAME = Capability 8
+ST-lgtdg04-GV14-NAME = Capability 9
+ST-lgtdg04-GV15-NAME = Capability 10
+ST-lgtdg04-GV16-NAME = Capability 11
+ST-lgtdg04-GV17-NAME = Capability 12
+ST-lgtdg04-GV18-NAME = Capability 13
+ST-lgtdg04-GV19-NAME = Capability 14
+ST-lgtdg04-GV20-NAME = Last Poll
+ST-lgtdg04-GV21-NAME = Last Event
+ST-lgtdg04-GV22-NAME = Event Connected
+
+# 0.5.0 Phase 5 generic presentation pool 5
+ND-lgtdg05-NAME = LG ThinQ Appliance
+ND-lgtdg05-ICON = GenericCtl
+ST-lgtdg05-ST-NAME = Run State
+ST-lgtdg05-GV1-NAME = Remote Control
+ST-lgtdg05-GV2-NAME = Remaining Time
+ST-lgtdg05-GV3-NAME = Total Time
+ST-lgtdg05-GV6-NAME = Capability 1
+ST-lgtdg05-GV7-NAME = Capability 2
+ST-lgtdg05-GV8-NAME = Capability 3
+ST-lgtdg05-GV9-NAME = Capability 4
+ST-lgtdg05-GV10-NAME = Capability 5
+ST-lgtdg05-GV11-NAME = Capability 6
+ST-lgtdg05-GV12-NAME = Capability 7
+ST-lgtdg05-GV13-NAME = Capability 8
+ST-lgtdg05-GV14-NAME = Capability 9
+ST-lgtdg05-GV15-NAME = Capability 10
+ST-lgtdg05-GV16-NAME = Capability 11
+ST-lgtdg05-GV17-NAME = Capability 12
+ST-lgtdg05-GV18-NAME = Capability 13
+ST-lgtdg05-GV19-NAME = Capability 14
+ST-lgtdg05-GV20-NAME = Last Poll
+ST-lgtdg05-GV21-NAME = Last Event
+ST-lgtdg05-GV22-NAME = Event Connected
+
+# 0.5.0 Phase 5 generic presentation pool 6
+ND-lgtdg06-NAME = LG ThinQ Appliance
+ND-lgtdg06-ICON = GenericCtl
+ST-lgtdg06-ST-NAME = Run State
+ST-lgtdg06-GV1-NAME = Remote Control
+ST-lgtdg06-GV2-NAME = Remaining Time
+ST-lgtdg06-GV3-NAME = Total Time
+ST-lgtdg06-GV6-NAME = Capability 1
+ST-lgtdg06-GV7-NAME = Capability 2
+ST-lgtdg06-GV8-NAME = Capability 3
+ST-lgtdg06-GV9-NAME = Capability 4
+ST-lgtdg06-GV10-NAME = Capability 5
+ST-lgtdg06-GV11-NAME = Capability 6
+ST-lgtdg06-GV12-NAME = Capability 7
+ST-lgtdg06-GV13-NAME = Capability 8
+ST-lgtdg06-GV14-NAME = Capability 9
+ST-lgtdg06-GV15-NAME = Capability 10
+ST-lgtdg06-GV16-NAME = Capability 11
+ST-lgtdg06-GV17-NAME = Capability 12
+ST-lgtdg06-GV18-NAME = Capability 13
+ST-lgtdg06-GV19-NAME = Capability 14
+ST-lgtdg06-GV20-NAME = Last Poll
+ST-lgtdg06-GV21-NAME = Last Event
+ST-lgtdg06-GV22-NAME = Event Connected
+
+# 0.5.0 Phase 5 generic presentation pool 7
+ND-lgtdg07-NAME = LG ThinQ Appliance
+ND-lgtdg07-ICON = GenericCtl
+ST-lgtdg07-ST-NAME = Run State
+ST-lgtdg07-GV1-NAME = Remote Control
+ST-lgtdg07-GV2-NAME = Remaining Time
+ST-lgtdg07-GV3-NAME = Total Time
+ST-lgtdg07-GV6-NAME = Capability 1
+ST-lgtdg07-GV7-NAME = Capability 2
+ST-lgtdg07-GV8-NAME = Capability 3
+ST-lgtdg07-GV9-NAME = Capability 4
+ST-lgtdg07-GV10-NAME = Capability 5
+ST-lgtdg07-GV11-NAME = Capability 6
+ST-lgtdg07-GV12-NAME = Capability 7
+ST-lgtdg07-GV13-NAME = Capability 8
+ST-lgtdg07-GV14-NAME = Capability 9
+ST-lgtdg07-GV15-NAME = Capability 10
+ST-lgtdg07-GV16-NAME = Capability 11
+ST-lgtdg07-GV17-NAME = Capability 12
+ST-lgtdg07-GV18-NAME = Capability 13
+ST-lgtdg07-GV19-NAME = Capability 14
+ST-lgtdg07-GV20-NAME = Last Poll
+ST-lgtdg07-GV21-NAME = Last Event
+ST-lgtdg07-GV22-NAME = Event Connected
+
+# 0.5.0 Phase 5 generic presentation pool 8
+ND-lgtdg08-NAME = LG ThinQ Appliance
+ND-lgtdg08-ICON = GenericCtl
+ST-lgtdg08-ST-NAME = Run State
+ST-lgtdg08-GV1-NAME = Remote Control
+ST-lgtdg08-GV2-NAME = Remaining Time
+ST-lgtdg08-GV3-NAME = Total Time
+ST-lgtdg08-GV6-NAME = Capability 1
+ST-lgtdg08-GV7-NAME = Capability 2
+ST-lgtdg08-GV8-NAME = Capability 3
+ST-lgtdg08-GV9-NAME = Capability 4
+ST-lgtdg08-GV10-NAME = Capability 5
+ST-lgtdg08-GV11-NAME = Capability 6
+ST-lgtdg08-GV12-NAME = Capability 7
+ST-lgtdg08-GV13-NAME = Capability 8
+ST-lgtdg08-GV14-NAME = Capability 9
+ST-lgtdg08-GV15-NAME = Capability 10
+ST-lgtdg08-GV16-NAME = Capability 11
+ST-lgtdg08-GV17-NAME = Capability 12
+ST-lgtdg08-GV18-NAME = Capability 13
+ST-lgtdg08-GV19-NAME = Capability 14
+ST-lgtdg08-GV20-NAME = Last Poll
+ST-lgtdg08-GV21-NAME = Last Event
+ST-lgtdg08-GV22-NAME = Event Connected
+
+CMD-FRDRYF-NAME = Test Refrigerator Setpoint (DRY RUN)
+CMD-FRDRYZ-NAME = Test Freezer Setpoint (DRY RUN)
+ND-lgtdmicro-NAME = LG ThinQ Microwave
+ND-lgtdmicro-ICON = GenericCtl
+ST-lgtdmicro-ST-NAME = Run State
+ST-lgtdmicro-GV1-NAME = Remote Control
+ST-lgtdmicro-GV2-NAME = Remaining Time
+ST-lgtdmicro-GV3-NAME = Total Time
+ST-lgtdmicro-GV4-NAME = Microwave Light
+ST-lgtdmicro-GV5-NAME = Microwave Fan
+ST-lgtdmicro-GV20-NAME = Last Poll
+ST-lgtdmicro-GV21-NAME = Last Event
+ST-lgtdmicro-GV22-NAME = Event Connected
+
+
+CMDP-LGTD_ICE_PLUS-VALUE-NAME = Ice Plus
+CMDP-LGTD_FRIDGE_DRY_F-VALUE-NAME = Refrigerator Setpoint
+CMDP-LGTD_FREEZER_DRY_F-VALUE-NAME = Freezer Setpoint

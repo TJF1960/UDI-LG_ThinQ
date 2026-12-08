@@ -1,0 +1,410 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nodeDefs>
+  <nodeDef id="lgtdctl" nodeType="139" nls="lgtdctl">
+    <sts>
+      <st id="ST" editor="LGTD_CONN" uom="25" />
+      <st id="GV1" editor="LGTD_MODE" uom="25" />
+      <st id="GV2" editor="LGTD_BOOL" uom="25" />
+      <st id="GV3" editor="TIME" uom="151" />
+      <st id="GV4" editor="INTEGER" uom="25" />
+      <st id="GV5" editor="INTEGER" uom="25" />
+      <st id="GV6" editor="TIME" uom="151" />
+      <st id="GV7" editor="LGTD_PAT" uom="25" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+        <cmd id="DISCOVER" />
+        <cmd id="EXPORT" />
+        <cmd id="DUMPCAPS" />
+      </accepts>
+    </cmds>
+    <isController>true</isController>
+  </nodeDef>
+  <nodeDef id="lgtdappl" nodeType="139" nls="lgtdappl">
+    <sts>
+      <st id="ST" editor="LGTD_APPSTATE" uom="25" />
+      <st id="GV1" editor="LGTD_BOOL" uom="25" />
+      <st id="GV2" editor="INTEGER" uom="25" />
+      <st id="GV20" editor="TIME" uom="151" />
+      <st id="GV22" editor="LGTD_BOOL" uom="25" />
+      <st id="GV3" editor="INTEGER" uom="25" />
+      <st id="GV6" editor="INTEGER" uom="25" />
+      <st id="GV7" editor="INTEGER" uom="25" />
+      <st id="GV8" editor="INTEGER" uom="25" />
+      <st id="GV9" editor="INTEGER" uom="25" />
+      <st id="GV10" editor="INTEGER" uom="25" />
+      <st id="GV11" editor="INTEGER" uom="25" />
+      <st id="GV12" editor="INTEGER" uom="25" />
+      <st id="GV13" editor="INTEGER" uom="25" />
+      <st id="GV14" editor="INTEGER" uom="25" />
+      <st id="GV15" editor="INTEGER" uom="25" />
+      <st id="GV16" editor="INTEGER" uom="25" />
+      <st id="GV17" editor="INTEGER" uom="25" />
+      <st id="GV18" editor="INTEGER" uom="25" />
+      <st id="GV19" editor="INTEGER" uom="25" />
+      <st id="GV21" editor="TIME" uom="151" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+        <cmd id="SETCAP">
+          <p id="SLOT" editor="LGTD_CAP_SLOT" />
+          <p id="VALUE" editor="LGTD_CAP_VALUE" />
+        </cmd>
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="lgtdwasher" nodeType="139" nls="lgtdwasher">
+    <sts>
+      <st id="ST" editor="LGTD_APPSTATE" uom="25" />
+      <st id="GV1" editor="LGTD_BOOL" uom="25" />
+      <st id="GV2" editor="INTEGER" uom="25" />
+      <st id="GV3" editor="INTEGER" uom="25" />
+      <st id="GV4" editor="INTEGER" uom="25" />
+      <st id="GV20" editor="TIME" uom="151" />
+      <st id="GV21" editor="TIME" uom="151" />
+      <st id="GV22" editor="LGTD_BOOL" uom="25" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+        <cmd id="START" />
+        <cmd id="STOP" />
+        <cmd id="POWEROFF" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="lgtddryer" nodeType="139" nls="lgtddryer">
+    <sts>
+      <st id="ST" editor="LGTD_APPSTATE" uom="25" />
+      <st id="GV1" editor="LGTD_BOOL" uom="25" />
+      <st id="GV2" editor="INTEGER" uom="25" />
+      <st id="GV3" editor="INTEGER" uom="25" />
+      <st id="GV20" editor="TIME" uom="151" />
+      <st id="GV21" editor="TIME" uom="151" />
+      <st id="GV22" editor="LGTD_BOOL" uom="25" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+        <cmd id="START" />
+        <cmd id="STOP" />
+        <cmd id="POWEROFF" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="lgtdmicro" nodeType="139" nls="lgtdmicro">
+    <sts>
+      <st id="ST" editor="LGTD_APPSTATE" uom="25" />
+      <st id="GV1" editor="LGTD_BOOL" uom="25" />
+      <st id="GV2" editor="INTEGER" uom="25" />
+      <st id="GV20" editor="TIME" uom="151" />
+      <st id="GV22" editor="LGTD_BOOL" uom="25" />
+      <st id="GV4" editor="LGTD_MICRO_LIGHT" uom="25" />
+      <st id="GV5" editor="LGTD_MICRO_FAN" uom="25" />
+      <st id="GV3" editor="INTEGER" uom="25" />
+      <st id="GV21" editor="TIME" uom="151" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+        <cmd id="LIGHTOFF" />
+        <cmd id="LIGHTLOW" />
+        <cmd id="LIGHTHIGH" />
+        <cmd id="FANOFF" />
+        <cmd id="FANLOW" />
+        <cmd id="FANMED" />
+        <cmd id="FANHIGH" />
+        <cmd id="FANTURBO" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="lgtdoven" nodeType="139" nls="lgtdoven">
+    <sts>
+      <st id="ST" editor="LGTD_APPSTATE" uom="25" />
+      <st id="GV1" editor="LGTD_BOOL" uom="25" />
+      <st id="GV2" editor="INTEGER" uom="25" />
+      <st id="GV20" editor="TIME" uom="151" />
+      <st id="GV22" editor="LGTD_BOOL" uom="25" />
+      <st id="GV3" editor="INTEGER" uom="25" />
+      <st id="GV6" editor="LGTD_APPSTATE" uom="25" />
+      <st id="GV7" editor="LGTD_APPSTATE" uom="25" />
+      <st id="GV8" editor="INTEGER" uom="17" />
+      <st id="GV9" editor="INTEGER" uom="17" />
+      <st id="GV10" editor="LGTD_BOOL" uom="25" />
+      <st id="GV11" editor="LGTD_BOOL" uom="25" />
+      <st id="GV12" editor="INTEGER" uom="25" />
+      <st id="GV13" editor="INTEGER" uom="25" />
+      <st id="GV14" editor="LGTD_OVEN_COOK" uom="25" />
+      <st id="GV15" editor="LGTD_OVEN_COOK" uom="25" />
+      <st id="GV21" editor="TIME" uom="151" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="lgtdovensingle" nodeType="139" nls="lgtdovensingle">
+    <sts>
+      <st id="ST" editor="LGTD_APPSTATE" uom="25" />
+      <st id="GV1" editor="LGTD_BOOL" uom="25" />
+      <st id="GV2" editor="INTEGER" uom="25" />
+      <st id="GV3" editor="INTEGER" uom="25" />
+      <st id="GV6" editor="LGTD_APPSTATE" uom="25" />
+      <st id="GV8" editor="INTEGER" uom="17" />
+      <st id="GV10" editor="LGTD_BOOL" uom="25" />
+      <st id="GV12" editor="INTEGER" uom="25" />
+      <st id="GV14" editor="LGTD_OVEN_COOK" uom="25" />
+      <st id="GV20" editor="TIME" uom="151" />
+      <st id="GV21" editor="TIME" uom="151" />
+      <st id="GV22" editor="LGTD_BOOL" uom="25" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="lgtdg01" nodeType="139" nls="lgtdg01">
+    <sts>
+      <st id="ST" editor="LGTD_APPSTATE" uom="25" />
+      <st id="GV1" editor="LGTD_BOOL" uom="25" />
+      <st id="GV2" editor="INTEGER" uom="25" />
+      <st id="GV20" editor="TIME" uom="151" />
+      <st id="GV22" editor="LGTD_BOOL" uom="25" />
+      <st id="GV3" editor="INTEGER" uom="25" />
+      <st id="GV6" editor="INTEGER" uom="25" />
+      <st id="GV7" editor="INTEGER" uom="25" />
+      <st id="GV8" editor="INTEGER" uom="25" />
+      <st id="GV9" editor="INTEGER" uom="25" />
+      <st id="GV10" editor="INTEGER" uom="25" />
+      <st id="GV11" editor="INTEGER" uom="25" />
+      <st id="GV12" editor="INTEGER" uom="25" />
+      <st id="GV13" editor="INTEGER" uom="25" />
+      <st id="GV14" editor="INTEGER" uom="25" />
+      <st id="GV15" editor="INTEGER" uom="25" />
+      <st id="GV16" editor="INTEGER" uom="25" />
+      <st id="GV17" editor="INTEGER" uom="25" />
+      <st id="GV18" editor="INTEGER" uom="25" />
+      <st id="GV19" editor="INTEGER" uom="25" />
+      <st id="GV21" editor="TIME" uom="151" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="lgtdg02" nodeType="139" nls="lgtdg02">
+    <sts>
+      <st id="ST" editor="LGTD_APPSTATE" uom="25" />
+      <st id="GV1" editor="LGTD_BOOL" uom="25" />
+      <st id="GV2" editor="INTEGER" uom="25" />
+      <st id="GV20" editor="TIME" uom="151" />
+      <st id="GV22" editor="LGTD_BOOL" uom="25" />
+      <st id="GV3" editor="INTEGER" uom="25" />
+      <st id="GV6" editor="INTEGER" uom="25" />
+      <st id="GV7" editor="INTEGER" uom="25" />
+      <st id="GV8" editor="INTEGER" uom="25" />
+      <st id="GV9" editor="INTEGER" uom="25" />
+      <st id="GV10" editor="INTEGER" uom="25" />
+      <st id="GV11" editor="INTEGER" uom="25" />
+      <st id="GV12" editor="INTEGER" uom="25" />
+      <st id="GV13" editor="INTEGER" uom="25" />
+      <st id="GV14" editor="INTEGER" uom="25" />
+      <st id="GV15" editor="INTEGER" uom="25" />
+      <st id="GV16" editor="INTEGER" uom="25" />
+      <st id="GV17" editor="INTEGER" uom="25" />
+      <st id="GV18" editor="INTEGER" uom="25" />
+      <st id="GV19" editor="INTEGER" uom="25" />
+      <st id="GV21" editor="TIME" uom="151" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="lgtdg03" nodeType="139" nls="lgtdg03">
+    <sts>
+      <st id="ST" editor="LGTD_APPSTATE" uom="25" />
+      <st id="GV1" editor="LGTD_BOOL" uom="25" />
+      <st id="GV2" editor="INTEGER" uom="25" />
+      <st id="GV20" editor="TIME" uom="151" />
+      <st id="GV22" editor="LGTD_BOOL" uom="25" />
+      <st id="GV3" editor="INTEGER" uom="25" />
+      <st id="GV6" editor="INTEGER" uom="25" />
+      <st id="GV7" editor="INTEGER" uom="25" />
+      <st id="GV8" editor="INTEGER" uom="25" />
+      <st id="GV9" editor="INTEGER" uom="25" />
+      <st id="GV10" editor="INTEGER" uom="25" />
+      <st id="GV11" editor="INTEGER" uom="25" />
+      <st id="GV12" editor="INTEGER" uom="25" />
+      <st id="GV13" editor="INTEGER" uom="25" />
+      <st id="GV14" editor="INTEGER" uom="25" />
+      <st id="GV15" editor="INTEGER" uom="25" />
+      <st id="GV16" editor="INTEGER" uom="25" />
+      <st id="GV17" editor="INTEGER" uom="25" />
+      <st id="GV18" editor="INTEGER" uom="25" />
+      <st id="GV19" editor="INTEGER" uom="25" />
+      <st id="GV21" editor="TIME" uom="151" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="lgtdg04" nodeType="139" nls="lgtdg04">
+    <sts>
+      <st id="ST" editor="LGTD_APPSTATE" uom="25" />
+      <st id="GV1" editor="LGTD_BOOL" uom="25" />
+      <st id="GV2" editor="INTEGER" uom="25" />
+      <st id="GV20" editor="TIME" uom="151" />
+      <st id="GV22" editor="LGTD_BOOL" uom="25" />
+      <st id="GV3" editor="INTEGER" uom="25" />
+      <st id="GV6" editor="INTEGER" uom="25" />
+      <st id="GV7" editor="INTEGER" uom="25" />
+      <st id="GV8" editor="INTEGER" uom="25" />
+      <st id="GV9" editor="INTEGER" uom="25" />
+      <st id="GV10" editor="INTEGER" uom="25" />
+      <st id="GV11" editor="INTEGER" uom="25" />
+      <st id="GV12" editor="INTEGER" uom="25" />
+      <st id="GV13" editor="INTEGER" uom="25" />
+      <st id="GV14" editor="INTEGER" uom="25" />
+      <st id="GV15" editor="INTEGER" uom="25" />
+      <st id="GV16" editor="INTEGER" uom="25" />
+      <st id="GV17" editor="INTEGER" uom="25" />
+      <st id="GV18" editor="INTEGER" uom="25" />
+      <st id="GV19" editor="INTEGER" uom="25" />
+      <st id="GV21" editor="TIME" uom="151" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="lgtdg05" nodeType="139" nls="lgtdg05">
+    <sts>
+      <st id="ST" editor="LGTD_APPSTATE" uom="25" />
+      <st id="GV1" editor="LGTD_BOOL" uom="25" />
+      <st id="GV2" editor="INTEGER" uom="25" />
+      <st id="GV20" editor="TIME" uom="151" />
+      <st id="GV22" editor="LGTD_BOOL" uom="25" />
+      <st id="GV3" editor="INTEGER" uom="25" />
+      <st id="GV6" editor="INTEGER" uom="25" />
+      <st id="GV7" editor="INTEGER" uom="25" />
+      <st id="GV8" editor="INTEGER" uom="25" />
+      <st id="GV9" editor="INTEGER" uom="25" />
+      <st id="GV10" editor="INTEGER" uom="25" />
+      <st id="GV11" editor="INTEGER" uom="25" />
+      <st id="GV12" editor="INTEGER" uom="25" />
+      <st id="GV13" editor="INTEGER" uom="25" />
+      <st id="GV14" editor="INTEGER" uom="25" />
+      <st id="GV15" editor="INTEGER" uom="25" />
+      <st id="GV16" editor="INTEGER" uom="25" />
+      <st id="GV17" editor="INTEGER" uom="25" />
+      <st id="GV18" editor="INTEGER" uom="25" />
+      <st id="GV19" editor="INTEGER" uom="25" />
+      <st id="GV21" editor="TIME" uom="151" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="lgtdg06" nodeType="139" nls="lgtdg06">
+    <sts>
+      <st id="ST" editor="LGTD_APPSTATE" uom="25" />
+      <st id="GV1" editor="LGTD_BOOL" uom="25" />
+      <st id="GV2" editor="INTEGER" uom="25" />
+      <st id="GV20" editor="TIME" uom="151" />
+      <st id="GV22" editor="LGTD_BOOL" uom="25" />
+      <st id="GV3" editor="INTEGER" uom="25" />
+      <st id="GV6" editor="INTEGER" uom="25" />
+      <st id="GV7" editor="INTEGER" uom="25" />
+      <st id="GV8" editor="INTEGER" uom="25" />
+      <st id="GV9" editor="INTEGER" uom="25" />
+      <st id="GV10" editor="INTEGER" uom="25" />
+      <st id="GV11" editor="INTEGER" uom="25" />
+      <st id="GV12" editor="INTEGER" uom="25" />
+      <st id="GV13" editor="INTEGER" uom="25" />
+      <st id="GV14" editor="INTEGER" uom="25" />
+      <st id="GV15" editor="INTEGER" uom="25" />
+      <st id="GV16" editor="INTEGER" uom="25" />
+      <st id="GV17" editor="INTEGER" uom="25" />
+      <st id="GV18" editor="INTEGER" uom="25" />
+      <st id="GV19" editor="INTEGER" uom="25" />
+      <st id="GV21" editor="TIME" uom="151" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="lgtdg07" nodeType="139" nls="lgtdg07">
+    <sts>
+      <st id="ST" editor="LGTD_APPSTATE" uom="25" />
+      <st id="GV1" editor="LGTD_BOOL" uom="25" />
+      <st id="GV2" editor="INTEGER" uom="25" />
+      <st id="GV20" editor="TIME" uom="151" />
+      <st id="GV22" editor="LGTD_BOOL" uom="25" />
+      <st id="GV3" editor="INTEGER" uom="25" />
+      <st id="GV6" editor="INTEGER" uom="25" />
+      <st id="GV7" editor="INTEGER" uom="25" />
+      <st id="GV8" editor="INTEGER" uom="25" />
+      <st id="GV9" editor="INTEGER" uom="25" />
+      <st id="GV10" editor="INTEGER" uom="25" />
+      <st id="GV11" editor="INTEGER" uom="25" />
+      <st id="GV12" editor="INTEGER" uom="25" />
+      <st id="GV13" editor="INTEGER" uom="25" />
+      <st id="GV14" editor="INTEGER" uom="25" />
+      <st id="GV15" editor="INTEGER" uom="25" />
+      <st id="GV16" editor="INTEGER" uom="25" />
+      <st id="GV17" editor="INTEGER" uom="25" />
+      <st id="GV18" editor="INTEGER" uom="25" />
+      <st id="GV19" editor="INTEGER" uom="25" />
+      <st id="GV21" editor="TIME" uom="151" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="lgtdg08" nodeType="139" nls="lgtdg08">
+    <sts>
+      <st id="ST" editor="LGTD_APPSTATE" uom="25" />
+      <st id="GV1" editor="LGTD_BOOL" uom="25" />
+      <st id="GV2" editor="INTEGER" uom="25" />
+      <st id="GV20" editor="TIME" uom="151" />
+      <st id="GV22" editor="LGTD_BOOL" uom="25" />
+      <st id="GV3" editor="INTEGER" uom="25" />
+      <st id="GV6" editor="INTEGER" uom="25" />
+      <st id="GV7" editor="INTEGER" uom="25" />
+      <st id="GV8" editor="INTEGER" uom="25" />
+      <st id="GV9" editor="INTEGER" uom="25" />
+      <st id="GV10" editor="INTEGER" uom="25" />
+      <st id="GV11" editor="INTEGER" uom="25" />
+      <st id="GV12" editor="INTEGER" uom="25" />
+      <st id="GV13" editor="INTEGER" uom="25" />
+      <st id="GV14" editor="INTEGER" uom="25" />
+      <st id="GV15" editor="INTEGER" uom="25" />
+      <st id="GV16" editor="INTEGER" uom="25" />
+      <st id="GV17" editor="INTEGER" uom="25" />
+      <st id="GV18" editor="INTEGER" uom="25" />
+      <st id="GV19" editor="INTEGER" uom="25" />
+      <st id="GV21" editor="TIME" uom="151" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+</nodeDefs>
